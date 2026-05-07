@@ -1,0 +1,36 @@
+{
+  "app": {
+    "name": "VeeraBob<",
+    "version": "1.0.0",
+    "defaultTheme": "dark"
+  },
+  "buttons": [
+    { "label": "AC",    "type": "action",    "action": "clear",     "span": 1 },
+    { "label": "+/_",   "type": "action",    "action": "negate",    "span": 1 },
+    { "label": "%",     "type": "action",    "action": "percent",   "span": 1 },
+    { "label": "÷",     "type": "operator",  "action": "divide",    "span": 1 },
+
+    { "label": "7",     "type": "number",    "action": "7",         "span": 1 },
+    { "label": "8",     "type": "number",    "action": "8",         "span": 1 },
+    { "label": "9",     "type": "number",    "action": "9",         "span": 1 },
+    { "label": "×",     "type": "operator",  "action": "multiply",  "span": 1 },
+
+    { "label": "4",     "type": "number",    "action": "4",         "span": 1 },
+    { "label": "5",     "type": "number",    "action": "5",         "span": 1 },
+    { "label": "6",     "type": "number",    "action": "6",         "span": 1 },
+    { "label": "−",     "type": "operator",  "action": "subtract",  "span": 1 },
+
+    { "label": "1",     "type": "number",    "action": "1",         "span": 1 },
+    { "label": "2",     "type": "number",    "action": "2",         "span": 1 },
+    { "label": "3",     "type": "number",    "action": "3",         "span": 1 },
+    { "label": "+",     "type": "operator",  "action": "add",       "span": 1 },
+
+    { "label": "0",     "type": "number",    "action": "0",         "span": 2 },
+    { "label": ".",     "type": "number",    "action": "dot",       "span": 1 },
+    { "label": "=",     "type": "equals",    "action": "equals",    "span": 1 }
+  ],
+  "history": {
+    "maxEntries": 10,
+    "storageKey": "VeeraBob_history"
+  }
+}

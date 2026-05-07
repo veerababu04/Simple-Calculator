@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VeeraBob</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="calc-wrapper">
+
+    <!-- Theme Toggle Row -->
+    <div class="theme-toggle-row">
+      <span class="theme-label" id="themeLabel">Dark</span>
+      <label class="toggle-switch" title="Toggle theme">
+        <input type="checkbox" id="themeToggle" />
+        <div class="toggle-track">
+          <div class="toggle-icon" id="toggleIcon">
+            <!-- Moon / Sun rendered via CSS & JS -->
+            ☀️
+          </div>
+        </div>
+      </label>
+    </div>
+
+    <!-- Calculator Body -->
+    <div class="calculator">
+
+      <!-- Display -->
+      <div class="display">
+        <div class="display-top">
+          <span class="calc-name">Calculator</span>
+          <span class="expression" id="expression"></span>
+        </div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <!-- Button Grid -->
+      <div class="btn-grid" id="btnGrid">
+
+        <!-- Row 1 -->
+        <button class="btn btn-action" data-action="clear">AC</button>
+        <button class="btn btn-action" data-action="negate">+/-</button>
+        <button class="btn btn-action" data-action="percent">%</button>
+        <button class="btn btn-op"     data-action="divide">÷</button>
+
+        <!-- Row 2 -->
+        <button class="btn btn-num" data-action="7">7</button>
+        <button class="btn btn-num" data-action="8">8</button>
+        <button class="btn btn-num" data-action="9">9</button>
+        <button class="btn btn-op"  data-action="multiply">×</button>
+
+        <!-- Row 3 -->
+        <button class="btn btn-num" data-action="4">4</button>
+        <button class="btn btn-num" data-action="5">5</button>
+        <button class="btn btn-num" data-action="6">6</button>
+        <button class="btn btn-op"  data-action="subtract">−</button>
+
+        <!-- Row 4 -->
+        <button class="btn btn-num" data-action="1">1</button>
+        <button class="btn btn-num" data-action="2">2</button>
+        <button class="btn btn-num" data-action="3">3</button>
+        <button class="btn btn-op"  data-action="add">+</button>
+
+        <!-- Row 5 -->
+        <button class="btn btn-num span-2" data-action="0">0</button>
+        <button class="btn btn-num" data-action="dot">.</button>
+        <button class="btn btn-eq"  data-action="equals">=</button>
+
+      </div>
+    </div>
+
+    <!-- History Panel -->
+    <div class="history-panel">
+      <div class="history-header">
+        <span class="history-title">History</span>
+        <button class="history-clear" id="historyClear">Clear</button>
+      </div>
+      <div class="history-list" id="historyList">
+        <div class="history-empty">No history yet</div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
